@@ -39,7 +39,9 @@ public:
     }
 
     virtual Vector<T, INPUT_SIZE> propagate_backward(const Vector<T, OUTPUT_SIZE>& next_error, T learning_rate) override {
-        Vector<T, OUTPUT_SIZE> delta = next_error * Layer<T, INPUT_SIZE, OUTPUT_SIZE>::activation_function_derivative(this->output);
+        // Use element_wise instead of * (dot product) to get specific gradients for each neuron
+        Vector<T, OUTPUT_SIZE> delta = next_error.element_wise(Layer<T, INPUT_SIZE, OUTPUT_SIZE>::activation_function_derivative(this->output));
+        
         // Calculate error for the previous layer - to be propagated back
         Vector<T, INPUT_SIZE> prev_error(static_cast<T>(0.0f));
         for (size_t i = 0; i < INPUT_SIZE; ++i) {

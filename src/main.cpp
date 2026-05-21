@@ -45,7 +45,7 @@ int main() {
     NeuralNetwork<float, IMAGE_WIDTH * IMAGE_HEIGHT, 78, 10> nn;
 
     // Train neural network
-    int epoch = 10;
+    int epoch = 60;
     std::cout << "\n\n=== Training neural network ===\n" << std::endl;
     std::random_device rd;
     std::mt19937 g(rd());
@@ -58,7 +58,7 @@ int main() {
 
             auto expected_output = Vector<float, 10>(static_cast<float>(0.0f));
             expected_output[tuple->class_id] = static_cast<float>(1.0f);
-            nn.train(data, expected_output, 0.01f);
+            nn.train(data, expected_output, 0.05f);
             drawProgressBar(static_cast<double>(i) / data_preparer.train_data.size() * 100.0);
         }
         double accuracy = 0.0;

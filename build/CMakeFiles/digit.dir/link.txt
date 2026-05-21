@@ -1,1 +1,0 @@
-/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/digit.dir/src/DataPreparer.cpp.o CMakeFiles/digit.dir/src/main.cpp.o CMakeFiles/digit.dir/src/stb_impl.cpp.o -o digit

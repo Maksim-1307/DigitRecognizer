@@ -54,4 +54,13 @@ public:
         }
         return result;
     }
+
+    // Explicit element-wise multiplication for backpropagation
+    Vector element_wise(const Vector& other) const {
+        Vector result;
+        for (size_t i = 0; i < N; ++i) {
+            result[i] = data[i] * other[i];
+        }
+        return result;
+    }
 };
