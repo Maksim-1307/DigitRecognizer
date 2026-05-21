@@ -1,0 +1,3 @@
+/Users/maksimmaltsev/Projects/digit-recognizer/build/CMakeFiles/digit.dir
+/Users/maksimmaltsev/Projects/digit-recognizer/build/CMakeFiles/edit_cache.dir
+/Users/maksimmaltsev/Projects/digit-recognizer/build/CMakeFiles/rebuild_cache.dir
