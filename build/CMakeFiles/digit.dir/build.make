@@ -72,10 +72,24 @@ include CMakeFiles/digit.dir/flags.make
 CMakeFiles/digit.dir/codegen:
 .PHONY : CMakeFiles/digit.dir/codegen
 
+CMakeFiles/digit.dir/src/DataPreparer.cpp.o: CMakeFiles/digit.dir/flags.make
+CMakeFiles/digit.dir/src/DataPreparer.cpp.o: /Users/maksimmaltsev/Projects/digit-recognizer/src/DataPreparer.cpp
+CMakeFiles/digit.dir/src/DataPreparer.cpp.o: CMakeFiles/digit.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/maksimmaltsev/Projects/digit-recognizer/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/digit.dir/src/DataPreparer.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/digit.dir/src/DataPreparer.cpp.o -MF CMakeFiles/digit.dir/src/DataPreparer.cpp.o.d -o CMakeFiles/digit.dir/src/DataPreparer.cpp.o -c /Users/maksimmaltsev/Projects/digit-recognizer/src/DataPreparer.cpp
+
+CMakeFiles/digit.dir/src/DataPreparer.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/digit.dir/src/DataPreparer.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/maksimmaltsev/Projects/digit-recognizer/src/DataPreparer.cpp > CMakeFiles/digit.dir/src/DataPreparer.cpp.i
+
+CMakeFiles/digit.dir/src/DataPreparer.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/digit.dir/src/DataPreparer.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/maksimmaltsev/Projects/digit-recognizer/src/DataPreparer.cpp -o CMakeFiles/digit.dir/src/DataPreparer.cpp.s
+
 CMakeFiles/digit.dir/src/main.cpp.o: CMakeFiles/digit.dir/flags.make
 CMakeFiles/digit.dir/src/main.cpp.o: /Users/maksimmaltsev/Projects/digit-recognizer/src/main.cpp
 CMakeFiles/digit.dir/src/main.cpp.o: CMakeFiles/digit.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/maksimmaltsev/Projects/digit-recognizer/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/digit.dir/src/main.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/maksimmaltsev/Projects/digit-recognizer/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/digit.dir/src/main.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/digit.dir/src/main.cpp.o -MF CMakeFiles/digit.dir/src/main.cpp.o.d -o CMakeFiles/digit.dir/src/main.cpp.o -c /Users/maksimmaltsev/Projects/digit-recognizer/src/main.cpp
 
 CMakeFiles/digit.dir/src/main.cpp.i: cmake_force
@@ -86,17 +100,35 @@ CMakeFiles/digit.dir/src/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/digit.dir/src/main.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/maksimmaltsev/Projects/digit-recognizer/src/main.cpp -o CMakeFiles/digit.dir/src/main.cpp.s
 
+CMakeFiles/digit.dir/src/stb_impl.cpp.o: CMakeFiles/digit.dir/flags.make
+CMakeFiles/digit.dir/src/stb_impl.cpp.o: /Users/maksimmaltsev/Projects/digit-recognizer/src/stb_impl.cpp
+CMakeFiles/digit.dir/src/stb_impl.cpp.o: CMakeFiles/digit.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/maksimmaltsev/Projects/digit-recognizer/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/digit.dir/src/stb_impl.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/digit.dir/src/stb_impl.cpp.o -MF CMakeFiles/digit.dir/src/stb_impl.cpp.o.d -o CMakeFiles/digit.dir/src/stb_impl.cpp.o -c /Users/maksimmaltsev/Projects/digit-recognizer/src/stb_impl.cpp
+
+CMakeFiles/digit.dir/src/stb_impl.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/digit.dir/src/stb_impl.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/maksimmaltsev/Projects/digit-recognizer/src/stb_impl.cpp > CMakeFiles/digit.dir/src/stb_impl.cpp.i
+
+CMakeFiles/digit.dir/src/stb_impl.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/digit.dir/src/stb_impl.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/maksimmaltsev/Projects/digit-recognizer/src/stb_impl.cpp -o CMakeFiles/digit.dir/src/stb_impl.cpp.s
+
 # Object files for target digit
 digit_OBJECTS = \
-"CMakeFiles/digit.dir/src/main.cpp.o"
+"CMakeFiles/digit.dir/src/DataPreparer.cpp.o" \
+"CMakeFiles/digit.dir/src/main.cpp.o" \
+"CMakeFiles/digit.dir/src/stb_impl.cpp.o"
 
 # External object files for target digit
 digit_EXTERNAL_OBJECTS =
 
+digit: CMakeFiles/digit.dir/src/DataPreparer.cpp.o
 digit: CMakeFiles/digit.dir/src/main.cpp.o
+digit: CMakeFiles/digit.dir/src/stb_impl.cpp.o
 digit: CMakeFiles/digit.dir/build.make
 digit: CMakeFiles/digit.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/maksimmaltsev/Projects/digit-recognizer/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX executable digit"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/maksimmaltsev/Projects/digit-recognizer/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Linking CXX executable digit"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/digit.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

@@ -16,4 +16,5 @@ public:
     int getHeight() const { return height; }
     
     virtual void readFromFile(const std::string& file_name) = 0;
+
 };

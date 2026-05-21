@@ -8,7 +8,9 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
+  "/Users/maksimmaltsev/Projects/digit-recognizer/src/DataPreparer.cpp" "CMakeFiles/digit.dir/src/DataPreparer.cpp.o" "gcc" "CMakeFiles/digit.dir/src/DataPreparer.cpp.o.d"
   "/Users/maksimmaltsev/Projects/digit-recognizer/src/main.cpp" "CMakeFiles/digit.dir/src/main.cpp.o" "gcc" "CMakeFiles/digit.dir/src/main.cpp.o.d"
+  "/Users/maksimmaltsev/Projects/digit-recognizer/src/stb_impl.cpp" "CMakeFiles/digit.dir/src/stb_impl.cpp.o" "gcc" "CMakeFiles/digit.dir/src/stb_impl.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

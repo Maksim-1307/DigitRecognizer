@@ -2,10 +2,7 @@
 
 #include "Image.hpp"
 
-#define STB_IMAGE_IMPLEMENTATION
 #include "./include/stb_image.h"
-
-#define STB_IMAGE_RESIZE_IMPLEMENTATION
 #include "./include/stb_image_resize2.h"
 
 
@@ -66,9 +63,6 @@ public:
 
             raw_data = std::move(img_normalized);
             
-            std::cout << "Image " << file_name << " resized from " << orig_width << "x" << orig_height 
-                      << " to " << width << "x" << height << " and normalized." << std::endl;
-
         } catch (const std::exception& e) {
             std::cerr << "Failed to process image: " << file_name << " | " << e.what() << std::endl;
         }

@@ -28,9 +28,9 @@ template <typename T>
 inline T fast_random_xavier(int input_size, int output_size) {
     static std::random_device rd;
     static std::mt19937 gen(rd());
+    static std::uniform_real_distribution<T> dis(static_cast<T>(-1.0f), static_cast<T>(1.0f));
     
     T limit = std::sqrt(6.0f) / std::sqrt(static_cast<T>(input_size + output_size));
-    std::uniform_real_distribution<T> dis(-limit, limit);
     
-    return dis(gen);
+    return dis(gen) * limit;
 }

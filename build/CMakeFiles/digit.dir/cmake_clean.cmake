@@ -1,6 +1,10 @@
 file(REMOVE_RECURSE
+  "CMakeFiles/digit.dir/src/DataPreparer.cpp.o"
+  "CMakeFiles/digit.dir/src/DataPreparer.cpp.o.d"
   "CMakeFiles/digit.dir/src/main.cpp.o"
   "CMakeFiles/digit.dir/src/main.cpp.o.d"
+  "CMakeFiles/digit.dir/src/stb_impl.cpp.o"
+  "CMakeFiles/digit.dir/src/stb_impl.cpp.o.d"
   "digit"
   "digit.pdb"
 )

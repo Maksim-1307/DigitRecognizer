@@ -129,6 +129,30 @@ digit/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/digit.dir/build.make CMakeFiles/digit.dir/build
 .PHONY : digit/fast
 
+src/DataPreparer.o: src/DataPreparer.cpp.o
+.PHONY : src/DataPreparer.o
+
+# target to build an object file
+src/DataPreparer.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/digit.dir/build.make CMakeFiles/digit.dir/src/DataPreparer.cpp.o
+.PHONY : src/DataPreparer.cpp.o
+
+src/DataPreparer.i: src/DataPreparer.cpp.i
+.PHONY : src/DataPreparer.i
+
+# target to preprocess a source file
+src/DataPreparer.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/digit.dir/build.make CMakeFiles/digit.dir/src/DataPreparer.cpp.i
+.PHONY : src/DataPreparer.cpp.i
+
+src/DataPreparer.s: src/DataPreparer.cpp.s
+.PHONY : src/DataPreparer.s
+
+# target to generate assembly for a file
+src/DataPreparer.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/digit.dir/build.make CMakeFiles/digit.dir/src/DataPreparer.cpp.s
+.PHONY : src/DataPreparer.cpp.s
+
 src/main.o: src/main.cpp.o
 .PHONY : src/main.o
 
@@ -153,6 +177,30 @@ src/main.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/digit.dir/build.make CMakeFiles/digit.dir/src/main.cpp.s
 .PHONY : src/main.cpp.s
 
+src/stb_impl.o: src/stb_impl.cpp.o
+.PHONY : src/stb_impl.o
+
+# target to build an object file
+src/stb_impl.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/digit.dir/build.make CMakeFiles/digit.dir/src/stb_impl.cpp.o
+.PHONY : src/stb_impl.cpp.o
+
+src/stb_impl.i: src/stb_impl.cpp.i
+.PHONY : src/stb_impl.i
+
+# target to preprocess a source file
+src/stb_impl.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/digit.dir/build.make CMakeFiles/digit.dir/src/stb_impl.cpp.i
+.PHONY : src/stb_impl.cpp.i
+
+src/stb_impl.s: src/stb_impl.cpp.s
+.PHONY : src/stb_impl.s
+
+# target to generate assembly for a file
+src/stb_impl.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/digit.dir/build.make CMakeFiles/digit.dir/src/stb_impl.cpp.s
+.PHONY : src/stb_impl.cpp.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -162,9 +210,15 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... digit"
+	@echo "... src/DataPreparer.o"
+	@echo "... src/DataPreparer.i"
+	@echo "... src/DataPreparer.s"
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"
+	@echo "... src/stb_impl.o"
+	@echo "... src/stb_impl.i"
+	@echo "... src/stb_impl.s"
 .PHONY : help
 
 
